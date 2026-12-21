@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Evidence appendix · Krishaa Dave</title>
+<style>
+@font-face{font-family:Inter;font-style:normal;font-weight:100 900;font-display:swap;src:url(inter.woff2) format("woff2")}
+:root{
+  --paper:#FAF8F4; --ink:#15120E; --muted:#6C655B; --line:#E0D6C8; --accent:#C2410C; --tint:#F3EEE5;
+  --sans:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);
+  font-size:8.9pt;line-height:1.34;-webkit-font-smoothing:antialiased;font-feature-settings:"ss01" 1,"cv05" 1}
+a{color:inherit;text-decoration:none;border-bottom:1px solid var(--line)}
+.page{max-width:186mm;margin:0 auto;padding:0 0 5mm}
+.page + .page{border-top:1px solid var(--line);padding-top:6mm}
+h1{font-size:21pt;line-height:1.05;letter-spacing:-0.02em;margin:0 0 1.6mm;font-weight:650}
+h2{font-size:11.6pt;line-height:1.12;letter-spacing:-0.01em;margin:0 0 1.2mm;font-weight:620}
+h3{font-size:7.3pt;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);font-weight:640;margin:3.2mm 0 .9mm}
+p{margin:0 0 1.5mm;max-width:96ch}
+.lede{font-size:9.9pt;line-height:1.38;color:#2A241D}
+.kicker{font-size:7.2pt;text-transform:uppercase;letter-spacing:.14em;color:var(--accent);font-weight:660;margin:0 0 1mm}
+.meta{font-size:7.7pt;color:var(--muted);margin:0 0 2mm}
+.meta code,.small code{font-family:var(--mono);font-size:7.4pt;color:#3B342B}
+.rule{height:1px;background:var(--line);margin:3mm 0}
+table{width:100%;border-collapse:collapse;font-size:7.45pt;line-height:1.27}
+th{text-align:left;font-weight:640;font-size:6.9pt;text-transform:uppercase;letter-spacing:.07em;color:var(--muted);
+  border-bottom:1px solid var(--ink);padding:0 1.6mm 1mm 0;vertical-align:bottom}
+td{border-bottom:1px solid var(--line);padding:.9mm 1.5mm .9mm 0;vertical-align:top}
+td.fig{font-weight:620;width:26%}
+td.where{color:var(--muted);width:13%;font-size:7.2pt}
+td.holds{width:42%}
+td.stat{width:19%;text-align:right;white-space:nowrap}
+.chip{display:inline-block;font-size:6.2pt;letter-spacing:.07em;text-transform:uppercase;font-weight:680;
+  padding:.6mm 1.2mm;border:1px solid var(--line);border-radius:2px;white-space:nowrap}
+.r{color:#1E5B36;border-color:#BBD3C2;background:#EDF4EF}
+.a{color:#7A3E06;border-color:#E4C9A8;background:#FBF1E4}
+.o{color:#5B5347;border-color:var(--line);background:var(--tint)}
+.n{color:#8A2C0C;border-color:#E7BCA9;background:#FBEDE6}
+.s{color:#3B4A63;border-color:#C4CDDD;background:#EEF1F6}
+code,pre{font-family:var(--mono);font-size:6.7pt;line-height:1.38}
+pre{margin:0 0 1.2mm;padding:1.4mm 2mm;background:var(--tint);border-left:2px solid var(--line);
+  white-space:pre-wrap;word-break:break-word;overflow-wrap:anywhere}
+pre .c{color:var(--muted)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:0 6mm}
+table.quote{background:var(--tint);font-size:7.1pt;margin-bottom:1.2mm}
+table.quote th{border-bottom:1px solid var(--muted);padding:1.2mm 1.6mm .8mm 1.6mm}
+table.quote td{border-bottom:1px solid #E7DED1;padding:.9mm 1.6mm}
+table.quote tr:last-child td{border-bottom:0}
+td.narrow{width:9%}
+ul{margin:0 0 1.2mm;padding-left:3.4mm}
+li{margin:0 0 .5mm}
+.small{font-size:7.4pt;color:var(--muted);line-height:1.34}
+.tag{font-family:var(--mono);font-size:7.2pt;color:#3B342B;background:var(--tint);padding:.2mm .9mm;border-radius:2px}
+.pghead{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid var(--ink);padding-bottom:1mm;margin-bottom:2.4mm}
+.pghead .no{font-size:7.4pt;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:640}
+.pghead .repo{font-family:var(--mono);font-size:6.9pt;color:var(--muted)}
+@media print{
+  @page{size:A4;margin:11mm 12mm 9mm}
+  html,body{background:#fff}
+  .page{max-width:none;padding:0;border:0;break-after:page;page-break-after:always}
+  .page:last-child{break-after:auto;page-break-after:auto}
+  a{border-bottom:0}
+  pre,table,blockquote{break-inside:avoid}
+  tr{break-inside:avoid}
+}
+</style>
+</head>
+<body>
+
+<!-- ============ CONTENTS ============ -->
+<section class="page" id="contents">
+  <p class="kicker">Evidence appendix</p>
+  <h1>Every figure on the page, and the record behind it</h1>
+  <p class="lede">This appendix exists so that a reader who does not trust the portfolio page can check it. Each project gets one page. A page lists the figures as the page prints them, the file each one comes from, the script or table that produces it, the definition it depends on, and, in a plain line, whatever the record does not hold.</p>
+
+  <h3>How to read a page</h3>
+  <table>
+    <tr><td class="fig"><span class="chip r">Reproducible</span></td><td>A reader with the repo can get this number from a committed file, or by running a committed script. Her records are not needed.</td></tr>
+    <tr><td class="fig"><span class="chip a">Arithmetic</span></td><td>A sum or division of inputs the record holds. The inputs and the result are both shown, so the step can be checked by hand.</td></tr>
+    <tr><td class="fig"><span class="chip o">Recorded only</span></td><td>In her own project records. The repo states the figure and states that it cannot reproduce it.</td></tr>
+    <tr><td class="fig"><span class="chip s">Setting</span></td><td>A design constant, not a measurement. It is in the code or the schema and says how the thing was built, not what happened.</td></tr>
+    <tr><td class="fig"><span class="chip n">Unsourced</span></td><td>Asserted in the record with no session, file or computation behind it that a reader can see. Different from not recorded, and the difference matters.</td></tr>
+  </table>
+
+  <h3>What is in each page</h3>
+  <table>
+    <tr><th>Page</th><th>Project</th><th>Figures covered</th></tr>
+    <tr><td class="fig narrow"><a href="#copilot">1</a></td><td>AI support copilot</td><td class="holds">600 tickets, 18 interviews, 25-user pilot, 30 to 21 minutes, 92% of 200, 184 cases, 19 of 25, nine minutes, 28.5 agent-hours, the gate constants</td></tr>
+    <tr><td class="fig narrow"><a href="#funnel">2</a></td><td>Onboarding funnel</td><td class="holds">41% drop, 100 per arm, 34 and 46 of 100, +12.0 points, +35.3%, p = 0.083, p = 0.042, z = 1.73, both intervals, about 19 and about 22 points</td></tr>
+    <tr><td class="fig narrow"><a href="#setu">3</a></td><td>Setu</td><td class="holds">5 interviews, 18 workers, 2 reversed decisions, 3 of 5 blocked, 10 fields, the cap of three, seven danger signs, four to six visits</td></tr>
+    <tr><td class="fig narrow"><a href="#retail">4</a></td><td>Online retail</td><td class="holds">759,613 lines, 5,824 customers, GBP 16.5M, 70% of 3,288, 18.4% at month 12, GBP 972,659, 1,436 customers, 25.0% to 50.4% churn, 25.2% at month 12</td></tr>
+    <tr><td class="fig narrow"><a href="#outside">5</a></td><td>Outside the four projects</td><td class="holds">The experience block's five figures and the education block, each with its plain line</td></tr>
+  </table>
+
+  <h3>Run it yourself</h3>
+  <p>The funnel statistics and the retail sums are the figures a reader can recompute by running committed code. The rest are counts of files, arithmetic on recorded inputs, or her own records, and each row says which. These are the exact commands, run at the commits named on each page.</p>
+<pre><span class="c"># funnel: the readout and the power calculation</span>
+python3 analysis/ab_test.py          <span class="c"># 34 vs 46: +12.0 points, z 1.73, p 0.083 two-sided, 0.042 one-sided</span>
+python3 design/sample_size.py        <span class="c"># 34% baseline, 100 per arm: 19.5 points at 80% power, 22.6 at 90%</span>
+
+<span class="c"># retail: the totals and the two weighted rates, from committed tables</span>
+python3 - &lt;&lt;'PY'
+import csv
+t=lambda f: list(csv.DictReader(open("tables/"+f)))
+print(sum(int(r["customers"]) for r in t("cohort_sizes.csv")))             <span class="c"># 5824 customers</span>
+print(round(sum(float(r["revenue"]) for r in t("monthly_summary.csv")),2))  <span class="c"># 16556339.89</span>
+c=[r for r in t("repeat_within_12m.csv") if "2010-01"&lt;=r["cohort_month"]&lt;="2010-11"]
+n=sum(int(r["customers"]) for r in c)
+print(n, round(sum(float(r["repeat_rate_12m_pct"])*int(r["customers"]) for r in c)/n,2),
+      round(sum(float(r["active_in_month_12_pct"])*int(r["customers"]) for r in c)/n,2))   <span class="c"># 3288 69.98 18.44</span>
+PY</pre>
+
+  <h3>Checked against these repositories, at these commits</h3>
+  <p class="small"><span class="tag">support-copilot-case-study 24bda1f</span> <span class="tag">onboarding-funnel-case-study 8f9a754</span> <span class="tag">setu-visit-closeout d079bd0</span> <span class="tag">setu-usage-and-iteration-record 94e72e4</span> <span class="tag">online-retail-cohort-analysis afab83f</span> <span class="tag">online-retail-holdout-kpi-monitoring 469a787</span></p>
+  <p class="small">Line numbers and quoted output are as they stand at these commits; a later push can move them. The portfolio repo is not used as a source: the copy pushed on 20 December predates the page that prints these figures, so the figures were checked against the page file itself.</p>
+</section>
+
+<!-- ============ COPILOT ============ -->
+<section class="page" id="copilot">
+  <div class="pghead"><span class="no">Appendix 1 of 5 · AI support copilot</span><span class="repo">support-copilot-case-study @ 24bda1f</span></div>
+  <h2>The pilot, and the one figure that is arithmetic</h2>
+  <p class="meta">Every figure below is printed in the copilot section or in the first tile of the stat band. The pilot's numbers are her own records, and the repo says in three places that it cannot reproduce them.</p>
+
+  <h3>Figures as the page prints them</h3>
+  <table>
+    <tr><th>Figure</th><th>Where</th><th>What the record holds</th><th>Status</th></tr>
+    <tr id="copilot-600"><td class="fig">600 support tickets, queried in SQL</td><td class="where">Problem</td><td class="holds"><code>sql/ticket_triage.sql</code>: ten parameterised queries written against an assumed schema. The tickets are the company's and are not published. She coded all of them herself over the ten months the helpdesk took them, with no second coder; the repo holds the query file, not the tickets.</td><td class="stat"><span class="chip o">Recorded only</span></td></tr>
+    <tr id="copilot-18i"><td class="fig">18 support-agent interviews</td><td class="where">Problem</td><td class="holds">Notes not published. <code>LIMITS.md</code>: "Neither can be checked from this repository." </td><td class="stat"><span class="chip o">Recorded only</span></td></tr>
+    <tr id="copilot-25"><td class="fig">25 users in the pilot; 19 of 25 still active at three months, 76%</td><td class="where">The number, stat band</td><td class="holds"><code>README.md</code> pilot table: "Users in the pilot | 25" and "Still active at three months | 19 of 25, 76%". 19 / 25 = 76%. <code>LIMITS.md</code>: no pilot telemetry. What counts as active is not defined in her records, as the page says.</td><td class="stat"><span class="chip o">Recorded only</span></td></tr>
+    <tr id="copilot-30-21"><td class="fig">30 to 21 minutes, median ticket handling; nine minutes, the drop</td><td class="where">The number, Limit</td><td class="holds">Same table: 30 minutes before, "about 21 minutes" during; 30 - 21 = 9. Definition: median minutes per ticket. <code>LIMITS.md</code>: no ticket timestamps, and "9 minutes, roughly 30%" is reproducible "as arithmetic: 9 / 30". The baseline window is not in her records.</td><td class="stat"><span class="chip o">Recorded only</span> <span class="chip a">Arithmetic</span></td></tr>
+    <tr id="copilot-92"><td class="fig">92% on a 200-case set</td><td class="where">The number, Limit</td><td class="holds"><code>evaluation/results_recorded.md</code>: "200 cases in the evaluation set, built with engineering"; "92% accuracy, audited by the company's auditors, using their labelling and their scoring rule". Per-case verdicts are not held, so it cannot be recomputed case by case.</td><td class="stat"><span class="chip o">Recorded only</span></td></tr>
+    <tr id="copilot-184"><td class="fig">184 cases judged correct out of 200</td><td class="where">The number</td><td class="holds"><code>results_recorded.md</code>: "92% of 200 is 184 cases. That is arithmetic on the recorded percentage, not a recorded case count." Shown: 0.92 x 200 = 184.</td><td class="stat"><span class="chip a">Arithmetic</span></td></tr>
+    <tr id="copilot-28-5"><td class="fig">about 28.5 agent-hours a day</td><td class="where">A projection</td><td class="holds">10 tickets a day (her assumption, stated as one on the page) x 19 agents still active (recorded) x 9 minutes (recorded) = 1,710 minutes = 28.5 hours. The page calls it a projection, not a measurement.</td><td class="stat"><span class="chip a">Arithmetic</span></td></tr>
+    <tr id="copilot-gates"><td class="fig">2 content words, half the question's words, a score of 2.0, 4.0 with two matched terms, top three passages, six stages, three gates</td><td class="where">Six stages, refusal gates</td><td class="holds"><code>retrieval/reference_retriever.py</code> lines 39 to 44: <code>TOP_K = 3</code>, <code>MIN_SCORE = 2.0</code>, <code>STRONG_SCORE = 4.0</code>, <code>MIN_TERMS = 2</code>, <code>MIN_COVERAGE = 0.5</code>. Stages are <code>docs/retrieval-and-prompting.md</code>, stages 1 to 5 plus the release gate.</td><td class="stat"><span class="chip s">Setting</span></td></tr>
+  </table>
+
+  <h3>What the record says about itself</h3>
+<table class="quote">
+    <tr><th>Figure in the case study</th><th>Reproduced by this repo</th><th>Why not</th></tr>
+    <tr><td>92% on 200 cases</td><td>No</td><td>per-case verdicts are not in my records</td></tr>
+    <tr><td>76% still active at three months</td><td>No</td><td>no pilot telemetry</td></tr>
+    <tr><td>30 minutes to about 21 minutes, median</td><td>No</td><td>no ticket timestamps</td></tr>
+    <tr><td>600 tickets, 18 interviews</td><td>No</td><td>the tickets and notes belong to the company</td></tr>
+    <tr><td>200 cases in the evaluation set</td><td>The count only</td><td>the template has the fields for 200 rows; the cases are not here</td></tr>
+    <tr><td>9 minutes, roughly 30%</td><td>Yes, as arithmetic</td><td>9 / 30; a difference of two medians, not a computation over data</td></tr>
+  </table>
+  <p class="small">Source: <code>LIMITS.md</code>, "Numbers the code here cannot reproduce, and why".</p>
+
+  <div class="two">
+    <div>
+      <h3>Definitions the figures depend on</h3>
+      <ul>
+        <li><b>Median handling time.</b> Median minutes per ticket, before and during the pilot. A median, so it says nothing about the slow tail.</li>
+        <li><b>Accuracy.</b> Correct verdicts out of 200, on the team's labelling and scoring rule. The page does not claim the rule as hers.</li>
+        <li><b>Active at three months.</b> Not defined in her records. The count is 19 of 25; the definition is not recorded.</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Not in the record</h3>
+      <ul>
+        <li>Per-case verdicts, or any failure breakdown by category.</li>
+        <li>How the 200 cases were sampled from real tickets.</li>
+        <li>The audit function's name, and whether labelling was blind.</li>
+        <li>Per-ticket timings, weekly activity, and the baseline dates.</li>
+        <li>Customer satisfaction, and a control group.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FUNNEL ============ -->
+<section class="page" id="funnel">
+  <div class="pghead"><span class="no">Appendix 2 of 5 · Onboarding funnel</span><span class="repo">onboarding-funnel-case-study @ 8f9a754</span></div>
+  <h2>The one test that can be recomputed from start to finish</h2>
+  <p class="meta">The recorded result is two rows. Every other funnel figure on the page is a statistic on those two rows, and the repo's two scripts print all of them.</p>
+
+  <h3>Figures as the page prints them</h3>
+  <table>
+    <tr><th>Figure</th><th>Where</th><th>What the record holds</th><th>Status</th></tr>
+    <tr id="funnel-41"><td class="fig">41% dropped at identity verification</td><td class="where">Problem, the number, funnel diagram</td><td class="holds">A Mixpanel funnel read by cohort. <code>LIMITS.md</code>: "No Mixpanel export ... The 41% cannot be recomputed from anything in this repo." The diagram's note says per-step counts are not in her records, which is why the steps carry no widths.</td><td class="stat"><span class="chip o">Recorded only</span></td></tr>
+    <tr id="funnel-100"><td class="fig">100 users per arm</td><td class="where">The number, chart title</td><td class="holds"><code>design/experiment-design.md</code>, sample size. <code>LIMITS.md</code>: "the sample size was a decision, not a computation".</td><td class="stat"><span class="chip s">Setting</span></td></tr>
+    <tr id="funnel-34-46"><td class="fig">34 and 46 of 100, 34 to 46, 34% and 46%</td><td class="where">The number, chart, stat band</td><td class="holds"><code>analysis/results_recorded.csv</code>, quoted in full below: control 100 users 34 activated, variant 100 users 46 activated.</td><td class="stat"><span class="chip r">Reproducible</span></td></tr>
+    <tr id="funnel-12"><td class="fig">+12.0 percentage points, relative +35.3%</td><td class="where">Chart</td><td class="holds"><code>analysis/ab_test.py</code> prints both from the two rows: 46 - 34 = 12 points; 12 / 34 = 35.3%. Two-proportion z-test, pooled standard error.</td><td class="stat"><span class="chip r">Reproducible</span></td></tr>
+    <tr id="funnel-083"><td class="fig">p = 0.083, significant at 90% and not at 95%; z = 1.73; 95% interval -1.6 to +25.6; 90% interval +0.6 to +23.4</td><td class="where">The number, chart, Limit</td><td class="holds"><code>ab_test.py</code> prints all of it: z 1.73, p two-sided 0.083, significant at 90% yes and at 95% no, both intervals on the pooled standard error. The page's Limit states the bar was set at readout rather than before launch.</td><td class="stat"><span class="chip r">Reproducible</span></td></tr>
+    <tr id="funnel-042"><td class="fig">p = 0.042, the one-sided reading rejected at readout</td><td class="where">Decision, Experience</td><td class="holds"><code>ab_test.py</code>: "p, one-sided 0.042". <code>README.md</code>: a 90% two-sided test and a 95% one-sided test are the same test here, and the two-sided bar is the one reported, because the question was whether the flow was different, not only better.</td><td class="stat"><span class="chip r">Reproducible</span></td></tr>
+    <tr id="funnel-19-22"><td class="fig">about 19 points at 95% confidence, about 22 at 90% power</td><td class="where">Limit</td><td class="holds"><code>design/sample_size.py</code> at a 34% baseline and 100 per arm: 19.5 points at 80% power, 22.6 at 90%. The page rounds both; its "5 to 8 point improvement would have been missed" follows from the same calculation, since anything under 19.5 sits below this design's resolution. <code>LIMITS.md</code> records that the pooled formula gives 19.5 and an equal-variance approximation 18.8, with the same conclusion.</td><td class="stat"><span class="chip r">Reproducible</span></td></tr>
+    <tr id="funnel-3step"><td class="fig">a three-step flow</td><td class="where">Decision, hypothesis</td><td class="holds">The design document states the hypothesis and the unit of randomisation. The individual screen changes are not in the repo: the case study deliberately does not reproduce them.</td><td class="stat"><span class="chip o">Recorded only</span></td></tr>
+  </table>
+
+  <h3>The recorded result, and what the scripts print from it</h3>
+<pre>arm,users,activated,note
+control,100,34,"existing flow, activation measured the same way in both arms"
+variant,100,46,"3 step onboarding flow"
+
+<span class="c">$ python3 analysis/ab_test.py</span>          <span class="c">$ python3 design/sample_size.py</span>
+Absolute lift            +12.0 points    Baseline conversion   34.0%
+Relative lift            +35.3%           Users per arm         100
+z                        1.73             Smallest detectable effect at 80% power: +19.5 points
+p, two-sided             0.083            Smallest detectable effect at 90% power: +22.6 points
+p, one-sided             0.042
+chi-square (1 df)        3.00
+95% interval             -1.6 to +25.6 points
+90% interval             +0.6 to +23.4 points
+Significant at 95%: no. Significant at 90%: yes.</pre>
+  <p class="small">Output abridged to the lines the page uses; the scripts print both standard errors too. Chart axis ticks are scale, not data.</p>
+
+  <div class="two">
+    <div>
+      <h3>Definitions the figures depend on</h3>
+      <ul>
+        <li><b>Activation.</b> Share of new users who finish onboarding and reach the activated state, measured the same way in both arms.</li>
+        <li><b>Two-sided, not one-sided.</b> The question was whether the new flow was different, not only better. The one-sided value is printed so the reader meets it rather than computing it.</li>
+        <li><b>Minimum detectable effect.</b> The smallest true effect the design could have called significant at the stated power, at 34% and 100 per arm.</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Not in the record</h3>
+      <ul>
+        <li>The Mixpanel export: funnel counts, cohort tables, per-user events.</li>
+        <li>The dates of the test period, and which cohort leaked.</li>
+        <li>Why three steps rather than two or four, and why the bar was set at readout.</li>
+        <li>The individual screen changes.</li>
+        <li>Guardrail data: retention, support contacts, verification failures, completion time.</li>
+        <li>How many other experiments ran that year. That is her account; nothing in the repo checks it.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SETU ============ -->
+<section class="page" id="setu">
+  <div class="pghead"><span class="no">Appendix 3 of 5 · Setu</span><span class="repo">setu-visit-closeout @ d079bd0 · usage record @ 94e72e4</span></div>
+  <h2>Five sessions, eighteen users, two reversed decisions</h2>
+  <p class="meta">Setu's artefacts are documents rather than data: a decision log, a rules file, a schema, and a usage record written from her notes. The counts on the page are counts of those documents and of the sessions in them.</p>
+
+  <h3>Figures as the page prints them</h3>
+  <table>
+    <tr><th>Figure</th><th>Where</th><th>What the record holds</th><th>Status</th></tr>
+    <tr id="setu-5"><td class="fig">5 in-depth interviews in Hindi before the build</td><td class="where">The number</td><td class="holds"><code>DECISIONS.md</code> cites R1 to R5 throughout. Usage record: "Five in-depth interviews in Hindi with frontline ASHA workers came before the build." Five sessions, each between 5 and 30 minutes, on her account. The notes are not published.</td><td class="stat"><span class="chip o">Recorded only</span></td></tr>
+    <tr id="setu-18"><td class="fig">18 ASHA workers used the prototype</td><td class="where">The number, stat band</td><td class="holds">Usage record, first line: "18 ASHA workers used Setu", with the setting: household visits, one report type, one district, one dialect. Its limits: "18 workers used Setu, but only these five were written up". She has confirmed the eighteen are every ASHA worker who used the prototype in those sessions, not a sample of a larger group. The record's opening line says household visits; she has since confirmed the sessions ran in August 2026 with her beside the worker rather than on household visits, and the page uses that account.</td><td class="stat"><span class="chip o">Recorded only</span></td></tr>
+    <tr id="setu-2"><td class="fig">2 product decisions the research reversed</td><td class="where">The number</td><td class="holds"><code>DECISIONS.md</code> D3 (voice-first to hybrid input) and D6 (minimum clarification to a cap of three). Both carry an evidence line and a "Changed from Phase 1" line, quoted below.</td><td class="stat"><span class="chip r">Reproducible</span></td></tr>
+    <tr id="setu-3of5"><td class="fig">3 of 5 never got far enough to judge the product</td><td class="where">Stat band, the five sessions</td><td class="holds">Usage record: "Three of five were blocked before or at the point of judging the product." Persons 1, 2 and 3, each written up with what happened and what it implies.</td><td class="stat"><span class="chip r">Reproducible</span></td></tr>
+    <tr id="setu-10fields"><td class="fig">10 fields, one report per visit; seven danger signs, negation</td><td class="where">The ten fields diagram</td><td class="holds"><code>schema/report_schema.json</code> has ten field objects: beneficiary, age, visit_type, bp, weight, fever, danger, referral, advice, followup. The diagram's two badges are the schema's <code>filled</code> and <code>review</code> states. <code>core/rules.md</code>, danger row: "the seven sign categories", negated mentions recorded as denials.</td><td class="stat"><span class="chip r">Reproducible</span></td></tr>
+    <tr id="setu-3q"><td class="fig">a cap of three clarifying questions per record</td><td class="where">Decision, D6</td><td class="holds"><code>DECISIONS.md</code> D6. The schema is explicit that the cap belongs to the AI path and is not in this build: <code>not_in_schema</code> lists it as "specified for the AI path, not implemented in this build".</td><td class="stat"><span class="chip r">Reproducible</span></td></tr>
+    <tr id="setu-4to6"><td class="fig">workers recall four to six visits at once</td><td class="where">Problem</td><td class="holds">Asserted in the setu-visit-closeout <code>README.md</code> ("Workers recall four to six visits at once, which is where households get mixed up") with no citation to a session or a document. The interview notes are not published, so the count has no artefact a reader can see.</td><td class="stat"><span class="chip n">Unsourced</span></td></tr>
+    <tr id="setu-setting"><td class="fig">one district, one report type, Hindi and Hinglish, one session in Marathi</td><td class="where">Limit</td><td class="holds">Usage record, "Who used it, and in what setting", and the Person 3 account, the Marathi session. The page's Limit repeats it in the same words.</td><td class="stat"><span class="chip r">Reproducible</span></td></tr>
+  </table>
+
+  <h3>What the decision log says, in its own words</h3>
+<pre><span class="c">D3. Hybrid input: voice for the narrative, taps for numbers and codes</span>
+Evidence: Voice is preferred for description; taps and selects are preferred for numbers
+and coded fields (R1, R3, R5).
+Changed from Phase 1: this is a real design change. Phase 1 listed voice versus tap as
+an open question and assumed voice-first throughout.
+
+<span class="c">D6. Clarifying questions are capped at three</span>
+Evidence: R3 put the tolerance plainly: two or three questions is fine, not ten.
+Changed from Phase 1: Phase 1 said "minimum clarification" with no numeric ceiling.
+The cap is new.</pre>
+  <p class="small">Source: <code>DECISIONS.md</code>, abridged to the evidence and change lines; each entry's "Chose" line is in the file.</p>
+
+  <div class="two">
+    <div>
+      <h3>Definitions the figures depend on</h3>
+      <ul>
+        <li><b>R1 to R5.</b> The five pre-build interviews, four ASHA workers and one facilitator. The log records no mapping onto the five sessions, and the page says so.</li>
+        <li><b>"Used the prototype."</b> Sessions with her in the room, helping where a worker was stuck: use with a person beside her, not a moderated test.</li>
+        <li><b>The gate.</b> <code>canSave(fields, acknowledged)</code> in <code>core/setu-core.js</code>; the schema states no bypass.</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Not in the record</h3>
+      <ul>
+        <li>Which eighteen, beyond the five written up.</li>
+        <li>Interview notes, recordings, completion rates, per-person scores.</li>
+        <li>Net minutes saved, and extraction accuracy on real field speech.</li>
+        <li>Willingness to pay beyond one worker's statement.</li>
+        <li>What the log's references (p17, p18, p27, I-1 to I-10) point to: the Phase 2 document is not published.</li>
+        <li>Any mapping of R1 to R5 onto Persons 1 to 5.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ RETAIL ============ -->
+<section class="page" id="retail">
+  <div class="pghead"><span class="no">Appendix 4 of 5 · Online retail</span><span class="repo">cohort analysis @ afab83f · holdout repo @ 469a787</span></div>
+  <h2>Public data, committed tables, and sums a reader can redo</h2>
+  <p class="meta">Every retail figure on the page comes out of a committed CSV except the 759,613 invoice lines, which is a row count from the cleaning script. That script's counts are published, and the chain to the total is below, so the count can be checked even though the workbook is not in the repo.</p>
+
+  <h3>Figures as the page prints them</h3>
+  <table>
+    <tr><th>Figure</th><th>Where</th><th>What the record holds</th><th>Status</th></tr>
+    <tr id="retail-759613"><td class="fig">759,613 invoice lines</td><td class="where">The number, stat band</td><td class="holds"><code>analysis/01_prepare_data.py</code> prints "clean rows" after six named cleaning rules; the README publishes each rule's count and the raw total. The 43.5 MB workbook is not committed, so the count cannot be re-derived here without downloading it.</td><td class="stat"><span class="chip a">Arithmetic</span></td></tr>
+    <tr id="retail-5824"><td class="fig">5,824 customers; GBP 16.5M revenue</td><td class="where">The number, stat band</td><td class="holds"><code>tables/cohort_sizes.csv</code>, 24 rows, sums to 5,824. <code>tables/monthly_summary.csv</code>, 24 months, sums to GBP 16,556,339.89 in product revenue; its invoice column sums to 35,818.</td><td class="stat"><span class="chip r">Reproducible</span></td></tr>
+    <tr id="retail-70"><td class="fig">70% of 3,288 customers across 11 cohorts bought again within 12 months</td><td class="where">The number</td><td class="holds"><code>tables/repeat_within_12m.csv</code>, the eleven cohorts from January to November 2010. Their sizes sum to 3,288; the rates weighted by cohort size give 69.98%, printed as 70%. The chart draws the same eleven: three labelled, the other eight as one band.</td><td class="stat"><span class="chip r">Reproducible</span></td></tr>
+    <tr id="retail-18-4"><td class="fig">18.4% bought in month 12 itself</td><td class="where">The number</td><td class="holds">The same table's <code>active_in_month_12_pct</code>, weighted the same way: 18.44%, printed as 18.4%.</td><td class="stat"><span class="chip r">Reproducible</span></td></tr>
+    <tr id="retail-972659"><td class="fig">GBP 972,659 with customers quiet for 91+ days; 1,436 customers</td><td class="where">The number, What I would do</td><td class="holds"><code>tables/recency_buckets.csv</code>: 91 to 180 days, 602 customers, GBP 468,273.96; 181+ days, 834 customers, GBP 504,385.33. Totals GBP 972,659.29 and 1,436. Trailing 12-month revenue as of 30 November 2011, not a forecast.</td><td class="stat"><span class="chip r">Reproducible</span></td></tr>
+    <tr id="retail-churn"><td class="fig">90-day churn 25.0% to 50.4%; 25.2% at month 12 for the November 2010 cohort</td><td class="where">Rejected</td><td class="holds"><code>tables/churn_90d.csv</code>: August 2011 buyers 0.2497, November 2010 buyers 0.5044, the last three months censored and excluded from the range. <code>tables/repeat_within_12m.csv</code>, the 2010-11 row: <code>active_in_month_12_pct</code> 25.2; the chart's other two labelled cohorts are January 2010 at 22.8 and August 2010 at 14.7, same column.</td><td class="stat"><span class="chip r">Reproducible</span></td></tr>
+    <tr id="retail-window"><td class="fig">December 2009 to November 2011</td><td class="where">Section kicker</td><td class="holds"><code>tables/monthly_summary.csv</code> has 24 rows, 2009-12 to 2011-11. The partial final month, December 2011, is dropped by the cleaning script, with its row count.</td><td class="stat"><span class="chip r">Reproducible</span></td></tr>
+  </table>
+
+  <h3>The chain to 759,613, from the published row counts</h3>
+<pre>raw rows, both worksheets                    1,067,371
+- exact duplicate lines                         -34,335
+- rows with no customer id                     -235,151
+- cancellations                                -18,390
+- non-positive quantity or price                   -70
+- postage, adjustment and test lines            -2,848
+- partial final month, December 2011           -16,964
+= clean rows                                    759,613
+
+<span class="c">11 cohorts, Jan to Nov 2010, weighted by cohort size</span>
+368 375 441 294 255 267 185 163 239 375 326  =  3,288 customers
+repeat within 12 months 69.98%   ·   active in month 12 18.44%</pre>
+  <p class="small">Rule names and counts are the README's and the cleaning script's; the arithmetic is this appendix's.</p>
+
+  <div class="two">
+    <div>
+      <h3>Definitions the figures depend on</h3>
+      <ul>
+        <li><b>Cohort.</b> The calendar month of a customer's first purchase in the window.</li>
+        <li><b>Retention in month N.</b> Share of the cohort with a purchase in calendar month N months after signup. Month 0 is 100% by construction and excluded from averages.</li>
+        <li><b>90-day churn.</b> Of customers who bought in month M, the share buying nothing in M+1, M+2 or M+3.</li>
+        <li><b>Revenue at risk.</b> Trailing 12-month revenue by days since last purchase, as of 30 November 2011.</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Not in the record</h3>
+      <ul>
+        <li>The transaction workbook: public and free to download, but not in the repo, so no figure was rebuilt from raw rows for this appendix.</li>
+        <li>Margin, acquisition cost, marketing spend: the dataset has none, so no LTV to CAC ratio and no profit claim.</li>
+        <li>Anything about a live business. The data ends on 9 December 2011.</li>
+        <li>The holdout's effect size, an assumption varied in <code>tables/uplift_sensitivity.csv</code>. No holdout figure is printed on the page.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ OUTSIDE ============ -->
+<section class="page" id="outside">
+  <div class="pghead"><span class="no">Appendix 5 of 5 · Outside the four projects</span><span class="repo">no repository holds these</span></div>
+  <h2>Outside the four projects, and the claims that are not figures</h2>
+  <p class="meta">The experience block carries five figures that belong to no project above and to no public repo. The page itself says where they come from and what is missing around them. The block below that does the same for the claims on the page that are not figures. This page records both rather than inventing an artefact.</p>
+
+  <table>
+    <tr><th>Figure</th><th>Where</th><th>What the record holds</th><th>Status</th></tr>
+    <tr id="outside-15"><td class="fig">15 employees in the company</td><td class="where">Experience</td><td class="holds">No published file. The page states every figure in this block is from her own record of the year in the role.</td><td class="stat"><span class="chip o">Recorded only</span></td></tr>
+    <tr id="outside-6"><td class="fig">6 people on my team</td><td class="where">Experience</td><td class="holds">No published file, same line as above.</td><td class="stat"><span class="chip o">Recorded only</span></td></tr>
+    <tr id="outside-5l"><td class="fig">INR 5L+ minimum revenue a month</td><td class="where">Experience</td><td class="holds">No published file. The page calls it a stated minimum on the book, not a measured average.</td><td class="stat"><span class="chip o">Recorded only</span></td></tr>
+    <tr id="outside-40"><td class="fig">40 discovery interviews</td><td class="where">Experience</td><td class="holds">No published file. The page records no separate prospect count, and says so.</td><td class="stat"><span class="chip o">Recorded only</span></td></tr>
+    <tr id="outside-14"><td class="fig">0 to 14% paid conversion, April 2025 to April 2026</td><td class="where">Experience</td><td class="holds">No published file. The page states the baseline, the window, that the three segments are combined, that the split by segment is not recorded, and that this is paid conversion rather than revenue. The pricing readout was not a controlled test, as the page says.</td><td class="stat"><span class="chip o">Recorded only</span></td></tr>
+    <tr id="outside-edu"><td class="fig">2023 to 2026, and the four verticals</td><td class="where">Education</td><td class="holds">Dates and role titles, not measurements. No artefact applies and none is claimed.</td><td class="stat"><span class="chip o">Recorded only</span></td></tr>
+  </table>
+
+  <h3>Claims on the page that are not figures</h3>
+  <p>Three section labels, two statements and one credential carry weight without carrying a number. They are checked the same way.</p>
+  <table>
+    <tr><th>Claim, as printed</th><th>Where</th><th>What the record holds</th><th>Status</th></tr>
+    <tr id="outside-controlled"><td class="fig">Controlled test on real funnel data</td><td class="where">Funnel label</td><td class="holds"><code>design/experiment-design.md</code>: random assignment at sign-up, one primary metric, a stated analysis plan. <code>results_recorded.csv</code> holds the two arms the label rests on.</td><td class="stat"><span class="chip r">Reproducible</span></td></tr>
+    <tr id="outside-public"><td class="fig">Independent public data, no company involved</td><td class="where">Retail label, Limit</td><td class="holds">UCI Online Retail II, dataset 502, CC BY 4.0, with the citation and the download link in the README. No company data appears anywhere in either retail repo.</td><td class="stat"><span class="chip r">Reproducible</span></td></tr>
+    <tr id="outside-coursework"><td class="fig">Coursework prototype, not a paid deployment</td><td class="where">Setu label, Limit</td><td class="holds">Usage record, status line: "a working prototype with a live demo, not a paid deployment. There is no outcome data and no revenue."</td><td class="stat"><span class="chip r">Reproducible</span></td></tr>
+    <tr id="outside-single-author"><td class="fig">no one else is recorded as working on it</td><td class="where">Setu Decision</td><td class="holds">Both Setu repos are single-author and the project documents name her. No record of another contributor exists, which is what the sentence claims; it is a claim about the record, not about the project.</td><td class="stat"><span class="chip o">Recorded only</span></td></tr>
+    <tr id="outside-two-experiments"><td class="fig">Two experiments that year were mine end to end</td><td class="where">Experience</td><td class="holds"><code>LIMITS.md</code>: "That is my own account of the year's work: nothing in this repository lets a reader check how many other experiments ran, or who owned them."</td><td class="stat"><span class="chip n">Unsourced</span></td></tr>
+    <tr id="outside-pspo"><td class="fig">PSPO I, Scrum.org</td><td class="where">Hero</td><td class="holds">A certification. It can be checked with the certifying body; nothing in these repositories records it.</td><td class="stat"><span class="chip o">Recorded only</span></td></tr>
+  </table>
+
+  <h3>What this means for a reader</h3>
+  <p>The four project pages can be checked from public files, and mostly are: every funnel statistic and almost every retail figure is recomputable from a committed table or script. The copilot's pilot numbers and Setu's session counts cannot be, because they are her records of work done inside a company or in the field, and the underlying data belongs to someone else or to no one. Those figures are marked <span class="chip o">Recorded only</span> on every page, for the reason the repo itself gives.</p>
+  <p>The experience block is the weakest of the set on this test, and it is worth saying plainly: nothing published backs it. What the page does instead is state its own limits inside the block, in the words a sceptical reader would use. A reader should treat those five figures as her account, which is what the page calls them.</p>
+
+  <p>Three artefacts would move the most rows from <span class="chip o">Recorded only</span> to <span class="chip r">Reproducible</span>: the per-case verdicts behind the 200, the pilot's per-ticket timings and weekly activity, and the five Setu session notes. Each is named in its repo's own limits file as the thing that file does not hold.</p>
+
+  <div class="rule"></div>
+  <p class="small">Evidence appendix for the portfolio page. Compiled 21 December 2026 from the public repositories named on page 1, at the commits given there. No figure here was invented, and none was rebuilt by a method the original did not use. Where a figure could not be traced to a file, the line says so.</p>
+</section>
+
+</body>
+</html>
