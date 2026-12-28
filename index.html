@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Krishaa Dave, Product Manager</title>
-<meta name="description" content="Krishaa Dave. Product Manager and founder's office operator in Mumbai. Four projects, each with its supporting number and that number's limit.">
+<meta name="description" content="Krishaa Dave. Product Manager and founder's office operator in Mumbai. Seven projects, each with its supporting number and that number's limit.">
 <meta name="author" content="Krishaa Dave">
 <meta name="theme-color" content="#FAF8F4">
 <link rel="canonical" href="https://krishaadave.github.io/portfolio/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Krishaa Dave, Product Manager">
-<meta property="og:description" content="Four projects, each with its supporting number and that number's limit.">
+<meta property="og:description" content="Seven projects, each with its supporting number and that number's limit.">
 <meta property="og:url" content="https://krishaadave.github.io/portfolio/">
 <meta property="og:image" content="https://krishaadave.github.io/portfolio/og.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -700,7 +700,7 @@ a.ev:hover,a.ev:focus-visible{text-decoration:underline;text-decoration-thicknes
       <p>In the copilot the diagnosis and the design were mine: <a class="ev" href="appendix.html#copilot-600">the 600 tickets</a> and the <a class="ev" href="appendix.html#copilot-18i">18 support-agent interviews</a> that put policy lookup ahead of everything else.</p>
       <p>Three decisions in the flow followed from that: retrieval before generation, visible rather than buried; per-field provenance, because a whole answer marked grounded hides the one line that is not; and approval as a gate rather than a suggestion. The retrieval quality was settled with engineering on a 200-case set: a case counted only if every statement traced to an accepted passage and a question the policy set does not cover was refused, and 92% of the 200 were scored correct, by the company's auditors on their own rule, on a set built by the team that built the retrieval.</p>
       <p>The onboarding rebuild I owned end to end: the funnel diagnosis, the test design, the readout and the recommendation.</p>
-      <p>One year in a founder's office building and shipping internal product: a support copilot and an onboarding rebuild. The four case studies below are those two, the Setu voice-first prototype I built on a product management programme, and a cohort analysis on public retail data. Each case study states its supporting number and that number's limit.</p>
+      <p>One year in a founder's office building and shipping internal product: a support copilot and an onboarding rebuild. The case studies below are those two, the Setu voice-first prototype I built on a product management programme, a cohort analysis on public retail data, and three pieces on public data: an A/B readout, a delivery-operations analysis in SQL, and a pricing teardown. Each case study states its supporting number and that number's limit.</p>
     </div>
   </div>
 </div>
@@ -720,7 +720,7 @@ a.ev:hover,a.ev:focus-visible{text-decoration:underline;text-decoration-thicknes
 <section class="numbered" id="work">
   <div class="wrap">
     <div class="keep keep-s"><div class="sec-head"><span class="idx"></span><h2>Selected work</h2></div>
-    <p class="sec-note">Four projects. Each case study states its supporting number and that number's limit.</p></div>
+    <p class="sec-note">Seven projects. Each case study states its supporting number and that number's limit.</p></div>
 
     <article class="case" id="copilot">
       <div>
@@ -1036,6 +1036,83 @@ a.ev:hover,a.ev:focus-visible{text-decoration:underline;text-decoration-thicknes
         <div class="step"><span class="lbl">What I would do</span><p>Report 12-month repeat rate and reactivation rate next to monthly active customers, and stop using 30-day churn as the headline for a seasonal catalogue.</p><p>The cost is that a 12-month number moves slowly and looks worse than a monthly one in any given month, and a reactivation calendar built around two moments a year means deliberately leaving most of the 1,436-name quiet list alone between them.</p><p>With another month I would run that list as a holdout against a fixed drip, so the timing claim is tested rather than argued.</p></div>
         <div class="step"><span class="lbl">The limit</span><p>A public dataset, not my employer's data, and no company is involved. In the holdout repo the campaign is simulated on real transactions and its effect size is an assumption, which the repo states before any number.</p></div>
         <div class="step"><span class="lbl">The counter-case</span><div class="limit-body"><p>The best case against this analysis is that two cohorts do not prove a season, that a November peak in 90-day churn is equally consistent with who was acquired in November as with the calendar, and that one wholesale account can move any average in a dataset this concentrated. It is one UK retailer, the data ends in 2011, and <a class="ev" href="appendix.html#retail-70">70% buying again within twelve months</a> counts a single repeat purchase as retention, which is a low bar.</p><p>On that reading this is a description of an old dataset dressed as a principle. I hold the narrower version: the comparison is consistent with a seasonal cycle, the decision it implies is cheap to reverse, and the timing claim is untested, because the holdout in the repo is simulated on real transactions and its effect size is an assumption.</p><p>The metric argument does not depend on the season being proven: a monthly churn number is the wrong headline for a catalogue that sells gifts, whatever the cause.</p></div></div>
+      </div>
+    </article>
+    <article class="case" id="ab-test">
+      <div>
+        <div class="keep keep-s"><p class="kicker">Experiment readout<span>Independent public data</span></p>
+        <h3>0.82 points of day-7 retention, and a test that could not see the difference it was asked about</h3></div>
+          <p class="co">Tactile Games' public Cookie Cats dataset, <a href="https://github.com/krishaadave/gate-placement-ab-test" target="_blank" rel="noopener">90,189 players in one A/B test</a></p>
+        <div class="go">
+          <a href="https://github.com/krishaadave/gate-placement-ab-test" target="_blank" rel="noopener">A/B readout<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 9L9 3M9 3H4M9 3V8" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></a>
+        </div>
+      </div>
+      <div class="steps">
+        <div class="step"><span class="lbl">Problem</span><p>A game puts a gate in front of players at level 30: wait or pay. Moving it to level 40 meets a more invested player and loses the players who never get there. The team needs a readout that says whether the change held, and what the test could not answer.</p></div>
+        <div class="step"><span class="lbl">Decision</span><p>Read the test out properly rather than reading the top-line difference: a two-proportion z-test on each retention metric with the arithmetic shown, Wilson intervals per arm, the smallest effect the sample could detect, a sample-ratio check on the split, and engagement as a guardrail so a retention gain could not hide a collapse in play.</p></div>
+        <div class="step proof"><span class="lbl">The number</span>
+          <div class="figs">
+            <div class="fig"><span class="num">0.82</span><span class="lab">points of day-7 retention lost by the level-40 gate, 19.02% to 18.20%, p = 0.0016</span></div>
+            <div class="fig"><span class="num">0.93</span><span class="lab">points is the smallest day-1 effect this sample could detect at 80% power, against an observed 0.59, so day 1 is no verdict rather than no effect</span></div>
+            <div class="fig"><span class="num">44,700 / 45,489</span><span class="lab">the split, a 1.7% imbalance that trips a sample-ratio check at p = 0.009</span></div>
+          </div>
+          <p class="fig-note">The 95% interval on the day-7 difference runs from 1.33 to 0.31 points below zero, so the loss stays inside the interval at its most favourable end. For the day-1 move to have cleared 95% the test would have needed about 111,000 players per arm instead of 45,000. Engagement did not move: median rounds 17 against 16, with a bootstrap interval of 1 to 0 on the difference.</p>
+        </div>
+        <div class="step"><span class="lbl">What I would do</span><p>Keep the gate at level 30. The later gate costs day-7 retention and buys nothing measurable in play, and the one thing that could justify it, revenue per player, is not in this dataset at all.</p><p>The next test should be a different one: gate placement decides who reaches the gate, so the payment question needs revenue per player in the readout and a sample powered for a half-point question.</p></div>
+        <div class="step"><span class="lbl">The limit</span><p>This is Tactile Games' public dataset, not my employer's test. I did not design or run it; I read it out, and the value is the readout discipline rather than the experiment.</p></div>
+        <div class="step"><span class="lbl">The counter-case</span><div class="limit-body"><p>The best case against this readout is that 0.82 points on one game in one market is small, that a 14-day window cannot see a slow effect either way, and that a retention-only readout cannot answer the monetisation question the change was made for. A 1.7% imbalance in the split also means the assignment may not be clean.</p><p>I hold the decision anyway, because it rests on the part that is measured: day 7 fell, the interval excludes zero, and play did not rise. What I would not claim is that a gate at 40 was a bad idea commercially, since this dataset carries no purchases.</p></div></div>
+      </div>
+    </article>
+
+    <article class="case" id="delivery">
+      <div>
+        <div class="keep keep-s"><p class="kicker">Delivery operations in SQL<span>Independent public data</span></p>
+        <h3>6.77% of 96,470 deliveries missed the promised date, and 71% of those misses were four days or worse</h3></div>
+          <p class="co">Olist public dataset, <a href="https://github.com/krishaadave/delivery-sla-analysis" target="_blank" rel="noopener">99,441 orders, September 2016 to October 2018</a></p>
+        <div class="go">
+          <a href="https://github.com/krishaadave/delivery-sla-analysis" target="_blank" rel="noopener">Delivery SLA analysis<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 9L9 3M9 3H4M9 3V8" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></a>
+        </div>
+      </div>
+      <div class="steps">
+        <div class="step"><span class="lbl">Problem</span><p>A marketplace promises a delivery date at checkout. The promise sells, and it is also a commitment the operation has to keep. The team needs to know how often it breaks, where, and what a break costs.</p></div>
+        <div class="step"><span class="lbl">Decision</span><p>Measure the promise in SQL against the promise itself, cost it in the only satisfaction signal in the data, then test whether the lever is the promise or the operation. Nine named queries, each saved as a table, with the tests and the counterfactuals in Python.</p></div>
+        <div class="step proof"><span class="lbl">The number</span>
+          <div class="figs">
+            <div class="fig"><span class="num">6.77%</span><span class="lab">of 96,470 delivered orders arrived after the promised date, 95% interval 6.62% to 6.93%</span></div>
+            <div class="fig"><span class="num">4,664</span><span class="lab">orders were four or more days late, 71% of all misses, and that band is where 7 in 10 customers rate 1 or 2 stars</span></div>
+            <div class="fig"><span class="num">4.29 / 2.27</span><span class="lab">average review stars on time against late, with 9.2% against 62.4% rated 1 or 2</span></div>
+          </div>
+          <p class="fig-note">The promise is not loose: median promise 24 days against median delivery 10, which puts the promise at the 91st percentile of actual delivery time, so tightening it is not free. Rio de Janeiro runs at 12.1% late with its promise at the 87th percentile of its own delivery times; Sao Paulo runs at 4.5% with its promise at the 95th. Bringing Rio to a 5% late rate needs 38 promised days instead of 25; Sao Paulo needs one more day.</p>
+        </div>
+        <div class="step"><span class="lbl">What I would do</span><p>Report the four-day-late count rather than the late rate, because that is where the reviews go. Work Rio first, then Maranhao and Ceara. Decide per state whether the promise moves or the operation does, and plan capacity to the peak months, where the late share triples.</p><p>Stop looking at the seller tail: the largest sellers have the worst late rate, so this is a network and carrier question rather than a long tail to prune.</p></div>
+        <div class="step"><span class="lbl">The limit</span><p>Observational, on public data. The review gap compares groups that were not randomly assigned, and the dataset carries no carrier, warehouse or route information, so the cause of the slow tail cannot be attributed.</p></div>
+        <div class="step"><span class="lbl">The counter-case</span><div class="limit-body"><p>The best case against it is that late parcels are also the long-distance and heavy ones, so the review gap may be measuring distance rather than lateness, and that the counterfactual columns assume delivery times would not change if the promise did, which is exactly what a real test would challenge.</p><p>I hold the first two recommendations because they rest on the measured gradient and on absolute counts, and I would test a per-state promise rather than ship it: it is cheap to reverse, and the review cost of being wrong shows up within a week.</p></div></div>
+      </div>
+    </article>
+
+    <article class="case" id="pricing">
+      <div>
+        <div class="keep keep-s"><p class="kicker">Pricing and packaging<span>Independent public data</span></p>
+        <h3>A $9 median entry price, a 2.1x second tier, and AI arriving as a second meter</h3></div>
+          <p class="co">Twelve work tools' own pricing pages, <a href="https://github.com/krishaadave/saas-packaging-teardown" target="_blank" rel="noopener">read on 28 December 2026</a></p>
+        <div class="go">
+          <a href="https://github.com/krishaadave/saas-packaging-teardown" target="_blank" rel="noopener">Packaging teardown<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 9L9 3M9 3H4M9 3V8" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></a>
+        </div>
+      </div>
+      <div class="steps">
+        <div class="step"><span class="lbl">Problem</span><p>In a crowded category price is easy to copy and packaging is not. Before a launch the question is where everyone puts the wall, what they charge at it, and what that leaves for a new entrant.</p></div>
+        <div class="step"><span class="lbl">Decision</span><p>Capture one row per product with the quoted price line and the URL, so every number can be checked against the page it came from, then compare the entry price, the ladder to the second tier, what bounds the free tier, and whether AI is sold separately.</p></div>
+        <div class="step proof"><span class="lbl">The number</span>
+          <div class="figs">
+            <div class="fig"><span class="num">$9.00</span><span class="lab">median entry price per user per month on annual billing, with 9 of the 11 per-seat products between $7 and $11</span></div>
+            <div class="fig"><span class="num">2.1x</span><span class="lab">median price of the second tier against the first, 1.3x to 2.5x, and it is where guests, admin and SSO live</span></div>
+            <div class="fig"><span class="num">5 of 12</span><span class="lab">now meter AI as credits or a request quota on top of seats</span></div>
+          </div>
+          <p class="fig-note">Every free tier in the set is a usage boundary rather than a feature teaser: four bound it by credits or usage, three by seats, three by objects and one by message history. Basecamp is the one flat plan, at $1.99 per user at 100 people against $9 per seat for the median product.</p>
+        </div>
+        <div class="step"><span class="lbl">What I would do</span><p>Enter at $9 to $10 per seat, and treat anything above $12 as needing a structural reason. Bound the free tier by objects if the value compounds with teammates and by seats if it is per person. Put guest access and admin controls in the second tier at about twice the first, and publish the price per AI request rather than selling opaque credits.</p></div>
+        <div class="step"><span class="lbl">The limit</span><p>One day of list prices, with no usage or revenue data behind them. I can say what is being sold, not which packaging works commercially, and this category edits its pages often.</p></div>
+        <div class="step"><span class="lbl">The counter-case</span><div class="limit-body"><p>The best case against a teardown is that what is visible on a pricing page is not what wins deals: negotiated rates, annual prepay, startup programmes and regional pricing are all invisible here, and twelve products are not the market.</p><p>I hold the structural findings, the ladder and the free-tier boundary, because they hold across twelve independent sellers and anyone can re-check them from the dataset. I would not price a product from this page alone.</p></div></div>
       </div>
     </article>
   </div>
