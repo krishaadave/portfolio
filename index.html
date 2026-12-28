@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Krishaa Dave, Product Manager</title>
-<meta name="description" content="Krishaa Dave. Product Manager and founder's office operator in Mumbai. Seven projects, each with its supporting number and that number's limit.">
+<meta name="description" content="Krishaa Dave. Product Manager and founder's office operator in Mumbai. Eight projects, each with its supporting number and that number's limit.">
 <meta name="author" content="Krishaa Dave">
 <meta name="theme-color" content="#FAF8F4">
 <link rel="canonical" href="https://krishaadave.github.io/portfolio/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Krishaa Dave, Product Manager">
-<meta property="og:description" content="Seven projects, each with its supporting number and that number's limit.">
+<meta property="og:description" content="Eight projects, each with its supporting number and that number's limit.">
 <meta property="og:url" content="https://krishaadave.github.io/portfolio/">
 <meta property="og:image" content="https://krishaadave.github.io/portfolio/og.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -700,7 +700,7 @@ a.ev:hover,a.ev:focus-visible{text-decoration:underline;text-decoration-thicknes
       <p>In the copilot the diagnosis and the design were mine: <a class="ev" href="appendix.html#copilot-600">the 600 tickets</a> and the <a class="ev" href="appendix.html#copilot-18i">18 support-agent interviews</a> that put policy lookup ahead of everything else.</p>
       <p>Three decisions in the flow followed from that: retrieval before generation, visible rather than buried; per-field provenance, because a whole answer marked grounded hides the one line that is not; and approval as a gate rather than a suggestion. The retrieval quality was settled with engineering on a 200-case set: a case counted only if every statement traced to an accepted passage and a question the policy set does not cover was refused, and 92% of the 200 were scored correct, by the company's auditors on their own rule, on a set built by the team that built the retrieval.</p>
       <p>The onboarding rebuild I owned end to end: the funnel diagnosis, the test design, the readout and the recommendation.</p>
-      <p>One year in a founder's office building and shipping internal product: a support copilot and an onboarding rebuild. The case studies below are those two, the Setu voice-first prototype I built on a product management programme, a cohort analysis on public retail data, and three pieces on public data: an A/B readout, a delivery-operations analysis in SQL, and a pricing teardown. Each case study states its supporting number and that number's limit.</p>
+      <p>One year in a founder's office building and shipping internal product: a support copilot and an onboarding rebuild. The case studies below are those two, the Setu voice-first prototype I built on a product management programme, a cohort analysis on public retail data, and four pieces on public data: an A/B readout, a delivery-operations analysis in SQL, a pricing teardown, and a quarter roadmap built from an open-source project's own backlog. Each case study states its supporting number and that number's limit.</p>
     </div>
   </div>
 </div>
@@ -720,7 +720,7 @@ a.ev:hover,a.ev:focus-visible{text-decoration:underline;text-decoration-thicknes
 <section class="numbered" id="work">
   <div class="wrap">
     <div class="keep keep-s"><div class="sec-head"><span class="idx"></span><h2>Selected work</h2></div>
-    <p class="sec-note">Seven projects. Each case study states its supporting number and that number's limit.</p></div>
+    <p class="sec-note">Eight projects. Each case study states its supporting number and that number's limit.</p></div>
 
     <article class="case" id="copilot">
       <div>
@@ -1113,6 +1113,32 @@ a.ev:hover,a.ev:focus-visible{text-decoration:underline;text-decoration-thicknes
         <div class="step"><span class="lbl">What I would do</span><p>Enter at $9 to $10 per seat, and treat anything above $12 as needing a structural reason. Bound the free tier by objects if the value compounds with teammates and by seats if it is per person. Put guest access and admin controls in the second tier at about twice the first, and publish the price per AI request rather than selling opaque credits.</p></div>
         <div class="step"><span class="lbl">The limit</span><p>One day of list prices, with no usage or revenue data behind them. I can say what is being sold, not which packaging works commercially, and this category edits its pages often.</p></div>
         <div class="step"><span class="lbl">The counter-case</span><div class="limit-body"><p>The best case against a teardown is that what is visible on a pricing page is not what wins deals: negotiated rates, annual prepay, startup programmes and regional pricing are all invisible here, and twelve products are not the market.</p><p>I hold the structural findings, the ladder and the free-tier boundary, because they hold across twelve independent sellers and anyone can re-check them from the dataset. I would not price a product from this page alone.</p></div></div>
+      </div>
+    </article>
+
+    <article class="case" id="roadmap">
+      <div>
+        <div class="keep keep-s"><p class="kicker">Roadmapping and prioritisation<span>Independent public data</span></p>
+        <h3>The loudest request cannot fit a sprint, and that is why it has been open 813 days</h3></div>
+          <p class="co">NocoDB's public backlog, <a href="https://github.com/krishaadave/backlog-prioritisation-roadmap" target="_blank" rel="noopener">127 open feature requests, read on 28 December 2026</a></p>
+        <div class="go">
+          <a href="https://github.com/krishaadave/backlog-prioritisation-roadmap" target="_blank" rel="noopener">Roadmap and handoff<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 9L9 3M9 3H4M9 3V8" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></a>
+        </div>
+      </div>
+      <div class="steps">
+        <div class="step"><span class="lbl">Problem</span><p>A quarter starts with more requests than capacity and no shared way to choose. The question is not which request is loudest, it is what fits, what gets cut, and what the person who owns the first item hands to engineering and design.</p></div>
+        <div class="step"><span class="lbl">Decision</span><p>Rank the whole open feature set by a stated demand signal (reactions plus half the comments), estimate the top 20 in points with a written rubric, then fit a six-sprint quarter for two engineers against 120 points of capacity. Write the cut list explicitly, and write the handoff pack for the first slice before the sprint starts.</p></div>
+        <div class="step proof"><span class="lbl">The number</span>
+          <div class="figs">
+            <div class="fig"><span class="num">285 vs 120</span><span class="lab">points of estimated work in the top 20 requests against the quarter's capacity, a ratio of 2.4</span></div>
+            <div class="fig"><span class="num">89.5</span><span class="lab">signal points on the loudest request, 19.6% of the whole backlog, estimated at 21 points against a 20-point sprint</span></div>
+            <div class="fig"><span class="num">28% → 45%</span><span class="lab">of total demand covered when the 21-point request is split into an 8-point schema slice and a 13-point records slice</span></div>
+          </div>
+          <p class="fig-note">Seven of the twenty estimated requests are larger than a single sprint, including the top two. A strict value-per-point plan funds twelve items, commits 86 of 120 points and leaves 34 points idle, while the request that carries a fifth of the demand stays open. The top 20 requests carry 69.7% of all demand; the other 107 carry 30.3% between them.</p>
+        </div>
+        <div class="step"><span class="lbl">What I would do</span><p>Fund the split rather than the whole item, and say so in the plan: schema copy in sprint 1, records in sprint 2. Name the cut out loud, including the second-loudest request at 21 points, rather than letting it disappear into a backlog nobody reads. Hold 26 points back for the unplanned work every quarter contains.</p><p>The handoff pack is the other half of the job: scope and non-goals, six acceptance criteria written so they can fail, the edge cases already visible in the issue thread, six open questions for engineering and three for design, and the two conditions under which I would stop and re-plan.</p></div>
+        <div class="step"><span class="lbl">The limit</span><p>The effort estimates are mine, not a team's. There was no engineering estimate, no design review and no planning meeting behind this plan; the handoff pack is the artefact that would start those conversations, not the output of them. And a reaction count measures the users who found the issue on GitHub, not the customers who never open the tracker.</p></div>
+        <div class="step"><span class="lbl">The counter-case</span><div class="limit-body"><p>The best case against it is that a roadmap built from reaction counts is a popularity contest, and that the two things a roadmap is really for, the customer about to leave and the bet nobody has asked for, are exactly what a reaction count cannot see. Move every estimate 50% and the coverage of demand swings from 21.5% to 64.7%, so the size of the plan is not defensible.</p><p>I hold the parts that do not depend on the signal being right: the capacity arithmetic, and the finding that a 21-point item starves in a 20-point cadence under every variant, because that is about the shape of the work rather than the size of the demand. The first call is stable in every variant; the cut line below the top three is not.</p></div></div>
       </div>
     </article>
   </div>
